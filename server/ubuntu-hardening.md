@@ -1,6 +1,21 @@
 > Ref:
 > https://oneuptime.com/blog/post/2026-03-02-how-to-harden-ubuntu-server-a-complete-security-checklist/view
 > https://cubepath.com/docs/server-setup/initial-security-configuration-on-ubuntu-debian
+>
+
+```
+Check server info
+Check current loggedin user: whoami
+View system details: hostnamectl
+Check exact ubuntu version: lsb_release -a
+Check current linux kernel version: uname -r
+
+Check netwrok interfaces: ip a
+Check server current ip address: hostaname -I
+
+Verify ssh server: sudo systemctl status ssh
+Verify ssh is listening on network: ss -tunpl | grep ssh(or custom port)
+```
 
 Step 1 upadtes:
 
