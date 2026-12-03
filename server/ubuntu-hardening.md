@@ -15,6 +15,14 @@ Check server current ip address: hostaname -I
 
 Verify ssh server: sudo systemctl status ssh
 Verify ssh is listening on network: ss -tunpl | grep ssh(or custom port)
+
+Linux stores user account info in:
+cat /etc/passwd
+
+
+sudo usermod -aG sudo username
+groups username
+
 ```
 
 Step 1 upadtes:
